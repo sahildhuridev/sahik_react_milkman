@@ -1,5 +1,4 @@
 /backend/venv
-/backend/project_milkman/db.sqlite3
 /backend/project_milkman/.gitignore
 /frontend/node_modules
 
